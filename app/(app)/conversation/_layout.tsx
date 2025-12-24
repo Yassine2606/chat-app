@@ -1,0 +1,14 @@
+import { Stack } from 'expo-router';
+
+export default function ConversationLayout() {
+  return (
+    <Stack
+      screenOptions={{
+        headerShown: false,
+      }}
+    >
+      <Stack.Screen name="select-users" />
+      <Stack.Screen name="create-confirmation" />
+    </Stack>
+  );
+}
